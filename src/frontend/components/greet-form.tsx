@@ -22,7 +22,9 @@ export function GreetForm() {
       const data = await res.json();
 
       if (!res.ok) {
-        throw new Error(data.error ?? `Request failed with status ${res.status}`);
+        throw new Error(
+          data.error ?? `Request failed with status ${res.status}`,
+        );
       }
 
       setMessage(data.message);
